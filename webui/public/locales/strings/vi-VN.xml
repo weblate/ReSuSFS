@@ -6,4 +6,8 @@
     <string name="status_title">Trạng thái SuSFS</string>
     <string name="status_active">Đang hoạt động - ẩn được thực thi bởi kernel</string>
     <string name="status_unsupported_version">Phiên bản ksu_susfs không được hỗ trợ</string>
+    <string name="status_binary_missing">Nhị phân ksu_susfs không được tìm thấy</string>
+    <string name="status_unknown">Không xác định</string>
+    <string name="status_kernel_version">SuSFS %s</string>
+    <string name="status_feature_count">%s tính năng được bật</string>
 </resources>
